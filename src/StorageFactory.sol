@@ -15,16 +15,9 @@ contract StorageFactory {
         listOfSimpleStorageContracts.push(simpleStorageContractVariable);
     }
 
-    function sfStore(
-        uint256 _simpleStorageIndex,
-        uint256 _simpleStorageNumber
-    ) public {
-        // Address
-        // ABI
+    function sfStore(uint256 _simpleStorageIndex, uint256 _simpleStorageNumber) public {
         // SimpleStorage(address(simpleStorageArray[_simpleStorageIndex])).store(_simpleStorageNumber);
-        listOfSimpleStorageContracts[_simpleStorageIndex].store(
-            _simpleStorageNumber
-        );
+        listOfSimpleStorageContracts[_simpleStorageIndex].store(_simpleStorageNumber);
     }
 
     function sfGet(uint256 _simpleStorageIndex) public view returns (uint256) {
